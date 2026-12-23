@@ -6,7 +6,7 @@
 
 A command-line tool for validating email addresses in bulk. This program allows you to check email addresses for several parameters. While this is not a 100% guarantee of a valid email, it helps to exclude clearly bad email addresses from your lists. It checks email format, detects disposable (temporary) email domains, and verifies MX records for domains.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Build status](https://github.com/idev-oss/CheckEmails/actions/workflows/release-aot.yml/badge.svg)](https://github.com/idev-oss/CheckEmails/actions/workflows/release-aot.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) [![Build status](https://github.com/ArdanOne/CheckEmails/actions/workflows/release-aot.yml/badge.svg)](https://github.com/ArdanOne/CheckEmails/actions/workflows/release-aot.yml)
 
 ---
 
@@ -56,7 +56,7 @@ The program performs three types of validation:
 
 Download from the Latest Release page and pick the ZIP for your OS. Inside the archive you will get the executable (`checkemails.exe` on Windows, `checkemails` on Linux/macOS).
 
-[Download from Latest Release (Windows x64, Linux x64, macOS ARM64)](https://github.com/idev-oss/CheckEmails/releases/latest)
+[Download from Latest Release (Windows x64, Linux x64, macOS ARM64)](https://github.com/ArdanOne/CheckEmails/releases/latest)
 
 Filenames to look for on the Releases page:
 
@@ -261,7 +261,7 @@ The list is automatically downloaded and cached. Use `-r` or `--refresh-disposab
 
 Скачайте архив с страницы последнего релиза и выберите ZIP для вашей ОС. Внутри архива — исполняемый файл (`checkemails.exe` для Windows, `checkemails` для Linux/macOS).
 
-[Скачать последнюю версию (Windows x64, Linux x64, macOS ARM64)](https://github.com/idev-oss/CheckEmails/releases/latest)
+[Скачать последнюю версию (Windows x64, Linux x64, macOS ARM64)](https://github.com/ArdanOne/CheckEmails/releases/latest)
 
 Имена файлов на странице релизов:
 
