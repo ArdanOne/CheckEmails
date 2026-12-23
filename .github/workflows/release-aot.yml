@@ -137,7 +137,8 @@ jobs:
         run: |
           set -euo pipefail
           shopt -s nullglob
-          for f in release/*.zip; do
+          cd release
+          for f in *.zip; do
             sha256sum "$f" > "$f.sha256"
           done
 
